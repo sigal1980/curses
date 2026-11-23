@@ -25,6 +25,22 @@
 </ul>
 <hr />
 <hr />
+Микроконтроллеры:
+<ul>
+  <li>RISC-V:
+    <ul>
+      <li>WCH:
+        <ul>
+          <li>CH32V003:<br />
+            <a href="./mcu/risc-v/wch/ch32v003/01-intro.md">CH32V003 - Введение</a>
+          </li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+</ul>
+<hr />
+<hr />
 Курсы LinuxFoundation:
 <hr />
 <ul>
