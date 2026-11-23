@@ -5,6 +5,8 @@
 <a href="#begin">С чего начать?</a><br />
 <a href="#editor">Какой редактор выбрать?</a><br />
 <a href="#assembler">Ассемблер</a><br />
+<a href="#assembler_install">Установка Ассемблера</a><br />
+<a href="#program_chip">Чем прошить чип</a><br />
 </p>
 
 <hr />
@@ -26,4 +28,12 @@
 
 <a name="assembler"></a>
 <h3>Ассемблер</h3>
-<p></p>
+<p>Ассемблер использую из пакета XPack: <a href="https://github.com/xpack-dev-tools/riscv-none-elf-gcc-xpack/releases" target="_blank">xpack-riscv-none-elf-gcc</a>. В наличии есть уже скомпилированные пакеты для Windows. Выбирайте свою платформу и вперед.</p>
+
+<a name="assembler_install"></a>
+<h3>Установка Ассемблера</h3>
+<p>Качаем архив. Распаковываем в удобное место. После этого добавляем в PATH путь к директории bin в этом архиве. Проверяем, введя в терминале: riscv-none-elf-as -v. В ответ должна появиться версия ассемблера. Все! Ассемблер установлен.</p>
+
+<a name="program_chip"></a>
+<h3>Чем прошить чип</h3>
+<p>В Windows использую фирменную утилиту для прошивки: <a href="./WCH-LinkUtility/" target="_blank">WCH-LinkUtility</a>. В Linux уже не помню. Как вспомню, так вставлю название и ссылку.</p>
