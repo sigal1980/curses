@@ -37,3 +37,5 @@
 <a name="program_chip"></a>
 <h3>Чем прошить чип</h3>
 <p>В Windows использую фирменную утилиту для прошивки: <a href="./WCH-LinkUtility/" target="_blank">WCH-LinkUtility</a>. В Linux уже не помню. Как вспомню, так вставлю название и ссылку.</p>
+
+<p>Далее: <a href="./02-first-program.md">Первая программа</a></p>

@@ -32,7 +32,8 @@
       <li>WCH:
         <ul>
           <li>CH32V003:<br />
-            <a href="./mcu/risc-v/wch/ch32v003/01-intro.md">CH32V003 - Введение</a>
+            <a href="./mcu/risc-v/wch/ch32v003/01-intro.md">CH32V003 - Введение</a><br/>
+            <a href="./mcu/risc-v/wch/ch32v003/02-first-program.md">CH32V003 - Первая программа</a><br />
           </li>
         </ul>
       </li>
