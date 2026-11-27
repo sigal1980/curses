@@ -2,6 +2,7 @@
 
 <p>
   <a href="#preparation">Подготовка</a><br />
+  <a href="#main">Функция main</a><br />
 </p>
 
 <hr />
