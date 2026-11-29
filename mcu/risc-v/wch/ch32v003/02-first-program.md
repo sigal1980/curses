@@ -1,9 +1,8 @@
-<h1>CH32V003 - Первая программа</h1>
+CH32V003 - Первая программа
+===========================
 
-<p>
-  <a href="#preparation">Подготовка</a><br />
-  <a href="#main">Функция main</a><br />
-</p>
+<a href="#preparation">Подготовка</a><br />
+<a href="#main">Функция main</a><br />
 
 <hr />
 
