@@ -1,3 +1,6 @@
 *.fodt#
 *.o
+*.elf
+*.bin
+*.hex
 **/.git/**
