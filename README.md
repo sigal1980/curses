@@ -8,6 +8,9 @@
     - Устройство
         - Двигатель\
         <a href="./vehicles/design/engine/ignition.md">Система зажигания</a>
+        - Тормозная система
+            - ABS\
+            <a href="./vehicles/design/brake/abs/induction-sensor.md">ABS датчик - индукционный</a>
     - Мастерская
         - VAG
             - Skoda\
