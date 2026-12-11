@@ -26,9 +26,9 @@
 - Микроконтроллеры
     - RISC-V
         - WCH
-            - CH32V003\
-            <a href="./mcu/risc-v/wch/ch32v003/01-intro.md">CH32V003 - Введение</a>\
-            <a href="./mcu/risc-v/wch/ch32v003/02-first-program.md">CH32V003 - Первая программа</a>
+            - [CH32V003 - Введение](./mcu/risc-v/wch/ch32v003/01-intro.md);
+            - [CH32V003 - Первая программа](./mcu/risc-v/wch/ch32v003/02-first-program.md);
+            - [CH32V003 - Отделяем общий код](./mcu/risc-v/wch/ch32v003/03-common-code.md);
 
 ----
 
