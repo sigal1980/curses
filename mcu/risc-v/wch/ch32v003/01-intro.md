@@ -41,6 +41,8 @@
 <a id="program_chip"></a>
 ## Чем прошить чип
 
-В Windows использую фирменную утилиту для прошивки: <a href="./WCH-LinkUtility/" target="_blank">WCH-LinkUtility</a>. В Linux уже не помню. Как вспомню, так вставлю название и ссылку.
+В Windows использую фирменную утилиту для прошивки: <a href="./WCH-LinkUtility/" target="_blank">WCH-LinkUtility</a>.
+
+В Linux ~~уже не помню. Как вспомню, так вставлю название и ссылку~~ можно использовать несколько утилит: от openocd до minichlink. Я использовал minichlink из репозитория <a href="https://github.com/cnlohr/ch32fun">ch32fun</a>. Утилиту придется собрать из исходников и вручную скопировать файл правил для программатора в `/etc/udev/rukez.d/`.
 
 Далее: <a href="./02-first-program.md">Первая программа</a>
