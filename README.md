@@ -34,6 +34,7 @@
             - [CH32V003 - Первая программа](./mcu/risc-v/wch/ch32v003/02-first-program.md);
             - [CH32V003 - Отделяем общий код](./mcu/risc-v/wch/ch32v003/03-common-code.md);
             - [CH32V003 - Таймеры без прерываний](./mcu/risc-v/wch/ch32v003/04-timer-simple.md);
+            - [CH32V003 - Отладка приложений](./mcu/risc-v/wch/ch32v003/05-debug.md);
 
 ----
 
