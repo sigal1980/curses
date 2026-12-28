@@ -36,6 +36,7 @@
             - [CH32V003 - Таймеры без прерываний](./mcu/risc-v/wch/ch32v003/04-timer-simple.md);
             - [CH32V003 - Отладка приложений](./mcu/risc-v/wch/ch32v003/05-debug.md);
             - [CH32V003 - Прерывания](./mcu/risc-v/wch/ch32v003/06-interrupt.md);
+            - [CH32V003 - Таймеры с прерываниями](./mcu/risc-v/wch/ch32v003/07-timer-interrupt.md)
 
 ----
 
