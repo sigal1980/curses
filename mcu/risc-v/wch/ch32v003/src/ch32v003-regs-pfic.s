@@ -27,7 +27,7 @@
 
 # Адреса обработчиков VTF (биты [31:1] — адрес, бит [0] — включение)
 .equ R32_PFIC_VTFADDRR0,        R32_PFIC_BASE + 0x60
-.equ R32_PFIC_VTFADDRR1,        R32_PFIC_BASE = 0x64
+.equ R32_PFIC_VTFADDRR1,        R32_PFIC_BASE + 0x64
 
 # Включение прерываний (запись 1 разрешает соответствующий IRQ)
 .equ R32_PFIC_IENR1,            R32_PFIC_BASE + 0x100
