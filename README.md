@@ -7,7 +7,10 @@
 - Автомобили
     - Устройство
         - Двигатель
-            - [Система зажигания](./vehicles/design/engine/ignition.md)
+            - Впускной тракт
+                - [Электронная дроссельная заслонка](./vehicles/design/engine/intake/e-throttle.md)
+            - Система зажигания
+                - [Система зажигания](./vehicles/design/engine/ignition/ignition.md)
         - Тормозная система
             - ABS
                 - [ABS датчик - индукционный](./vehicles/design/brake/abs/induction-sensor.md)
