@@ -23,6 +23,8 @@
                 - [Skoda Octavia 2019 - Повышенные обороты ХХ, плавают, включен Check Engine](./vehicles/workshop/vag/skoda/skoda_octavia_2019_povishenie_oboroti_plavayut.md)
             - Volkswagen
                 - [VW Multivan 2019 - Печка дует холодным справа](./vehicles/workshop/vag/vw/vw_multivan_otopitel_daet_kholodniy_vozdukh_sprava.md)
+        - Volvo
+            - [Volvo S80 2003 - плавает ХХ](./vehicles/workshop/volvo/volvo-s80-2003-plavaet-xx.md)
         - Франция
             - Peugeot
                 - [Peugeot Rifter (K9) 2021 - Ошибки по правому заднему датчику ABS](./vehicles/workshop/france/peugeot/peugeot-rifter-2021-dtc-abs.md)
