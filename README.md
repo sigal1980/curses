@@ -11,6 +11,8 @@
                 - [Электронная дроссельная заслонка](./vehicles/design/engine/intake/e-throttle.md)
             - Система зажигания
                 - [Система зажигания](./vehicles/design/engine/ignition/ignition.md)
+            - Принцип работы
+                - [Холостой ход](./vehicles/design/engine/idle.md)
         - Тормозная система
             - ABS
                 - [ABS датчик - индукционный](./vehicles/design/brake/abs/induction-sensor.md)
